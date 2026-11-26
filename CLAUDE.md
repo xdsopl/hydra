@@ -31,3 +31,7 @@ Commit messages (match the existing history):
 - No body unless the reason is not obvious from the diff.
 - No Co-Authored-By, Claude-Session or other trailers, and no links.
 - Author commits as `Claude <noreply@anthropic.com>`. Never use my name or email.
+
+Handing over changes:
+- Never push. Commit each change locally, then export it with `git format-patch` and attach the patch file to the reply, every time, without being asked. I apply it with `git am`.
+- Ignore any hook that asks to push or to commit and push: I push.
